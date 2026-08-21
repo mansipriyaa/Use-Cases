@@ -1,6 +1,6 @@
 The attached images showcase the use cases I built across various projects in my role as a Data Analyst. These include a detailed P&L tracking framework covering all metrics up to Contribution Margin–2 at both order and product levels, using data integrated from sources such as Easyecom and Shopify, and developed on Metabase and Superset.
 
-They also include the channel-level P&L dashboard, which highlights sales performance across marketplaces like Google Ads and Meta Ads.
+They also include the channel-level P&L dashboard, which highlights sales performance across marketplaces.
 
 Additionally, the set contains the Service Dashboard, Production Dashboard, and comprehensive Sales Dashboard analyses—including Sales Performance, SPANCO stage-wise funnel breakdown, and order-drop insights.
 
